@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Conecta Empleo - Mis Ofertas</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <!-- Barra superior (30% Azul) -->
+  <header class="navbar">
+    <div class="nav-container">
+      <div class="logo">Conecta Empleo</div>
+      
+      <nav class="nav-menu" aria-label="Menú principal">
+        <a href="index.html" class="active">Ofertas</a>
+        <span>·</span>
+        <a href="postulacion.html">Postulaciones</a>
+        <span>·</span>
+        <a href="comparar.html">Comparar</a>
+      </nav>
+
+      <button class="btn-search" id="btn-search" aria-label="Buscar ofertas" title="Buscar">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+      </button>
+    </div>
+
+    <div class="search-bar hidden" id="search-bar">
+      <input type="text" id="search-input" placeholder="Buscar puesto o empresa...">
+    </div>
+  </header>
+
+  <!-- Contenido principal (60% Blanco) -->
+  <main class="container">
+    <h1 class="page-title">Mis ofertas</h1>
+
+    <section class="offers-list" id="offers-list">
+      <article class="offer-card" data-title="Practicante de Desarrollo Web Frontend">
+        <div class="offer-header">
+          <h2>Practicante de Desarrollo Web Frontend</h2>
+          <span class="badge-days urgent">Faltan 3 días</span>
+        </div>
+        <p class="company">TechPeru Soluciones · Remoto</p>
+        <p class="offer-desc" id="desc-1">
+          Buscamos estudiante de últimos ciclos para maquetación responsiva, consumo de APIs REST y mantenimiento de componentes UI bajo metodología ágil.
+        </p>
+        <div class="offer-footer">
+          <span class="deadline">📅 Fecha límite: 13 Dic 2026</span>
+        </div>
+      </article>
+
+      <article class="offer-card" data-title="Asistente de Soporte TI y Redes">
+        <div class="offer-header">
+          <h2>Asistente de Soporte TI y Redes</h2>
+          <span class="badge-days">Faltan 8 días</span>
+        </div>
+        <p class="company">Innova Sur S.A.C. · Híbrido</p>
+        <p class="offer-desc" id="desc-2">
+          Apoyo en mesa de ayuda nivel 1, configuración de estaciones de trabajo, diagnóstico de conectividad y gestión de inventario tecnológico.
+        </p>
+        <div class="offer-footer">
+          <span class="deadline">📅 Fecha límite: 18 Dic 2026</span>
+        </div>
+      </article>
+    </section>
+
+    <section class="simple-explain-section">
+      <button class="btn-orange" id="btn-explica">
+        ✨ Explica en simple
+      </button>
+      
+      <div class="explain-options hidden" id="explain-options">
+        <button class="btn-option" id="opt-texto">📄 Texto</button>
+        <button class="btn-option" id="opt-audio">🔊 Audio</button>
+      </div>
+    </section>
+
+    <aside class="ai-box" aria-live="polite">
+      <div class="ai-header">
+        <span class="ai-dot" id="ai-dot"></span>
+        <strong>Asistente IA (simulado)</strong>
+      </div>
+      
+      <p class="ai-message" id="ai-message">
+        Hola. Pulsa "Explica en simple" para resumir estas ofertas con palabras fáciles.
+      </p>
+
+      <div class="ai-controls">
+        <button class="btn-ai btn-listen" id="btn-escuchar">▶ Escuchar</button>
+        <button class="btn-ai btn-off" id="btn-apagar">⏹ Apagar</button>
+      </div>
+    </aside>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

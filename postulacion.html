@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Conecta Empleo - Mis Postulaciones</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <!-- Barra superior (30% Azul) -->
+  <header class="navbar">
+    <div class="nav-container">
+      <div class="logo">Conecta Empleo</div>
+      
+      <nav class="nav-menu" aria-label="Menú principal">
+        <a href="index.html">Ofertas</a>
+        <span>·</span>
+        <a href="postulacion.html" class="active">Postulaciones</a>
+        <span>·</span>
+        <a href="comparar.html">Comparar</a>
+      </nav>
+
+      <button class="btn-search" id="btn-search" aria-label="Buscar" title="Buscar">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+      </button>
+    </div>
+
+    <div class="search-bar hidden" id="search-bar">
+      <input type="text" id="search-input" placeholder="Buscar en mis postulaciones...">
+    </div>
+  </header>
+
+  <!-- Contenido principal (60% Blanco) -->
+  <main class="container">
+    <h1 class="page-title">Mis Postulaciones</h1>
+
+    <section class="autocompleted-card" aria-label="Datos de postulación autocompletados">
+      <div class="card-badge-row">
+        <span class="autofill-tag">✓ Datos autocompletados de tu perfil</span>
+      </div>
+
+      <div class="info-grid">
+        <div class="info-item">
+          <span class="info-label">Puesto seleccionado</span>
+          <p class="info-value">Practicante de Desarrollo Web Frontend</p>
+        </div>
+
+        <div class="info-item">
+          <span class="info-label">Postulante</span>
+          <p class="info-value">Carlos Mendoza · Ingeniería de Software</p>
+        </div>
+
+        <div class="info-item">
+          <span class="info-label">Contacto</span>
+          <p class="info-value">carlos.mendoza@correo.edu.pe · 987 654 321</p>
+        </div>
+
+        <div class="info-item">
+          <span class="info-label">CV adjunto</span>
+          <p class="info-value file-pill">📄 CV_Carlos_Mendoza_2026.pdf</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="submit-section">
+      <button class="btn-orange" id="btn-enviar-cv">
+        Enviar CV
+      </button>
+
+      <div class="success-banner hidden" id="success-banner" role="status">
+        <svg class="check-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+          <polyline points="22 4 12 14.01 9 11.01"></polyline>
+        </svg>
+        <span>Tu cv fue enviado con exito</span>
+      </div>
+    </section>
+
+    <aside class="ai-box" aria-live="polite">
+      <div class="ai-header">
+        <span class="ai-dot active"></span>
+        <strong>Asistente IA (Simulado)</strong>
+      </div>
+
+      <p class="ai-message" id="ai-message">
+        ¿En qué te ayudo con tu postulación? Elige una opción:
+      </p>
+
+      <div class="ai-options-stack">
+        <button class="btn-ai-option" data-action="perfil">
+          🎯 Ofertas segun mi perfil
+        </button>
+        <button class="btn-ai-option" data-action="requisitos">
+          ❓ Preguntas por los requisitos
+        </button>
+        <button class="btn-ai-option" data-action="preferencias">
+          ⚙️ Cambiar preferencias
+        </button>
+      </div>
+    </aside>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

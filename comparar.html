@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Conecta Empleo - Comparar Ofertas</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <!-- Barra superior (30% Azul) -->
+  <header class="navbar">
+    <div class="nav-container">
+      <div class="logo">Conecta Empleo</div>
+      
+      <nav class="nav-menu" aria-label="Menú principal">
+        <a href="index.html">Ofertas</a>
+        <span>·</span>
+        <a href="postulacion.html">Postulaciones</a>
+        <span>·</span>
+        <a href="comparar.html" class="active">Comparar</a>
+      </nav>
+
+      <button class="btn-search" id="btn-search" aria-label="Buscar ofertas" title="Buscar">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+      </button>
+    </div>
+
+    <div class="search-bar hidden" id="search-bar">
+      <input type="text" id="search-input" placeholder="Buscar puesto o empresa...">
+    </div>
+  </header>
+
+  <!-- Contenido principal (60% Blanco) -->
+  <main class="container">
+    <h1 class="page-title">Mis ofertas</h1>
+
+    <section class="offers-list" id="offers-list">
+      <article class="offer-card selectable-card selected" data-title="Desarrollador Frontend Junior" data-id="1">
+        <div class="offer-header">
+          <div>
+            <h2>Desarrollador Frontend Junior</h2>
+            <p class="company">TechPeru Digital · S/ 1,800/mes · Remoto</p>
+          </div>
+          <label class="select-check" title="Seleccionada para comparar">
+            <input type="checkbox" class="offer-checkbox" checked>
+            <span class="checkmark">✓</span>
+          </label>
+        </div>
+
+        <div class="requirements-box">
+          <p class="req-title">Requisitos necesarios:</p>
+          <ul class="req-list">
+            <li class="req-ok">✅ HTML5, CSS3 y JavaScript (Cumples)</li>
+            <li class="req-ok">✅ Estudiante de últimos ciclos (Cumples)</li>
+            <li class="req-no">❌ Experiencia previa con React (No cumples)</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="offer-card selectable-card selected" data-title="Asistente de Soporte y Web" data-id="2">
+        <div class="offer-header">
+          <div>
+            <h2>Asistente de Soporte y Web</h2>
+            <p class="company">Innova Sur S.A.C. · S/ 1,500/mes · Híbrido</p>
+          </div>
+          <label class="select-check" title="Seleccionada para comparar">
+            <input type="checkbox" class="offer-checkbox" checked>
+            <span class="checkmark">✓</span>
+          </label>
+        </div>
+
+        <div class="requirements-box">
+          <p class="req-title">Requisitos necesarios:</p>
+          <ul class="req-list">
+            <li class="req-ok">✅ Maquetación web básica (Cumples)</li>
+            <li class="req-ok">✅ Disponibilidad part-time (Cumples)</li>
+            <li class="req-no">❌ Certificación en redes Cisco (No cumples)</li>
+          </ul>
+        </div>
+      </article>
+    </section>
+
+    <section class="compare-action-section">
+      <button class="btn-orange" id="btn-comparar-ofertas">
+        ⚖️ Comparar (<span id="selected-count">2</span> OFERTAS)
+      </button>
+    </section>
+
+    <aside class="ai-box" id="ai-comparator-box" aria-live="polite">
+      <div class="ai-header">
+        <span class="ai-dot active" id="ai-dot"></span>
+        <strong>Asistente IA · Comparador de Ofertas</strong>
+      </div>
+
+      <div class="comparison-table-wrap">
+        <table class="comp-table">
+          <thead>
+            <tr>
+              <th>Aspecto</th>
+              <th>Frontend Jr.</th>
+              <th>Soporte Web</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Paga</strong></td>
+              <td>S/ 1,800 / mes</td>
+              <td>S/ 1,500 / mes</td>
+            </tr>
+            <tr>
+              <td><strong>Modalidad</strong></td>
+              <td>100% Remoto</td>
+              <td>Híbrido (3 días oficina)</td>
+            </tr>
+            <tr>
+              <td><strong>Beneficios</strong></td>
+              <td>Bono internet + horario flexible</td>
+              <td>Vale alimentos + seguro FOLA</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="ai-summary-box">
+        <p class="summary-label">💡 Resumen: ¿Cuál te beneficia más?</p>
+        <p class="ai-message" id="ai-summary-text">
+          Te conviene más <strong>Desarrollador Frontend Junior</strong>: paga S/ 300 más al mes, es 100% remoto con bono de internet y se alinea directo con tu perfil web aunque te falte React.
+        </p>
+      </div>
+
+      <div class="ai-controls">
+        <button class="btn-ai btn-text-mode active" id="btn-modo-texto">📄 Texto</button>
+        <button class="btn-ai btn-listen" id="btn-modo-audio">🔊 Audio</button>
+      </div>
+    </aside>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
